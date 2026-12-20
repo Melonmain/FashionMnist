@@ -11,3 +11,4 @@ wheels/
 
 fashion_mnist/*
 corrected/*
+*.npz
